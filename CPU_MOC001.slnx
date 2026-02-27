@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CPU_MOC001.vcxproj" Id="710b7a37-d98c-4aab-86d9-0c05c203b64a" />
+</Solution>
